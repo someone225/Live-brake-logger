@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="ScottPlot.WinForms" Version="5.1.59" />
+    <PackageReference Include = "ScottPlot" Version = "3.72.01"/>
   </ItemGroup>
 
 </Project>

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\marks\\Desktop\\Live brake logger\\ConsoleApp1\\ConsoleApp1.csproj": {}
+    "C:\\Users\\marks\\Desktop\\Live brake logger\\logger\\logger.csproj": {}
   },
   "projects": {
-    "c:\\Users\\marks\\Desktop\\Live brake logger\\ConsoleApp1\\ConsoleApp1.csproj": {
+    "C:\\Users\\marks\\Desktop\\Live brake logger\\logger\\logger.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\marks\\Desktop\\Live brake logger\\ConsoleApp1\\ConsoleApp1.csproj",
-        "projectName": "ConsoleApp1",
-        "projectPath": "c:\\Users\\marks\\Desktop\\Live brake logger\\ConsoleApp1\\ConsoleApp1.csproj",
+        "projectUniqueName": "C:\\Users\\marks\\Desktop\\Live brake logger\\logger\\logger.csproj",
+        "projectName": "logger",
+        "projectPath": "C:\\Users\\marks\\Desktop\\Live brake logger\\logger\\logger.csproj",
         "packagesPath": "C:\\Users\\marks\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\marks\\Desktop\\Live brake logger\\ConsoleApp1\\obj\\",
+        "outputPath": "C:\\Users\\marks\\Desktop\\Live brake logger\\logger\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\marks\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -46,6 +46,10 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "dependencies": {
+            "ScottPlot": {
+              "target": "Package",
+              "version": "[3.72.1, )"
+            },
             "ScottPlot.WinForms": {
               "target": "Package",
               "version": "[5.1.59, )"
